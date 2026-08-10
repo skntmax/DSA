@@ -30,25 +30,4 @@ function subset(p , up ){
 
 } 
 
-<<<<<<< Updated upstream
-// console.log(subset2("", str));
-
-
-
-function  subset2(p="" , up="abc" ) { 
-    if(up=="") {
-      //  leftAns.push(p)
-      // console.log(p);
-      return  p
-    }
-     let c = up.charAt(0)
-     let leftAns = subset2(p+c, up.substring(0+1) )
-     let rightAns = subset2(p, up.substring(0+1) )
-     return [ leftAns , rightAns]
-   
-}
-
-console.log(subset2("", str));
-=======
 subset("" , str)
->>>>>>> Stashed changes

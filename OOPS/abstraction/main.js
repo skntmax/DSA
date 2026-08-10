@@ -1,4 +1,4 @@
-        class Bank {
+class Bank {
         #acc_no;
         #balance;
         #name;
@@ -36,5 +36,5 @@
         // 🔒 hidden internal logic
         #updateBalance(amount) {
             this.#balance += amount;
-        }
-        }
+            }
+    }

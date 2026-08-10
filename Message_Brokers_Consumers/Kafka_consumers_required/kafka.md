@@ -29,7 +29,7 @@ If you start 10 consumers:
 
 receives  1000 messages/sec
 
-Time take to process single  job by a consumer  : 50 ms/message 
+Time taken to process single  job by a consumer  : 50 millisecond/message 
 
 
 Now a single Consumer can process : 

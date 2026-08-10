@@ -1,7 +1,6 @@
 Consumers Required
 
 =
-
 Incoming Jobs/sec
 /
 Jobs processed per worker/sec
