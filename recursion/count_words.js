@@ -13,9 +13,9 @@ function countWords(str, i=0, res = []) {
         }
         return countWords(str.substr(i + 1), 0, res);
         }
-
      return countWords(str , i+1  , res)     
-}
+
+    }
 
 
 console.log(countWords(str , 0));
