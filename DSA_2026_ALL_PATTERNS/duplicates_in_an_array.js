@@ -344,7 +344,6 @@
 var findDuplicates = function(nums) {
   let res = []
     for(let i =0 ; i<nums.length ; i++ ) {
-
         const value = Math.abs(nums[i]);
         const newIndex = value - 1;
         if(nums[newIndex] <0) {
