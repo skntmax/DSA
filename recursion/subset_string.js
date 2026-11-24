@@ -27,7 +27,15 @@ function subset(p , up ){
   let ch =  up[0]
   subset(p+ch , up.slice(1) )
   subset(p , up.slice(1) )
-
 } 
 
 subset("" , str)
+
+
+// abc
+// ab
+// ac
+// a
+// bc
+// b
+// c

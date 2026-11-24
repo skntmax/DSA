@@ -47,7 +47,6 @@ class LL {
         this.head = prev 
         return this.head 
 
-        
     }
 
 }
