@@ -29,9 +29,10 @@ console.log("sorted arrya " , sortedArray );  // [1, 5, 6, 21, 23, 43, 88, 4332]
 
 let findElement = 6 
 let position = undefined 
- function linearSearch(sortedArray){ 
+
+function linearSearch(sortedArray){ 
      
-     for(let i=0;i<sortedArray.length ; i++){
+     for(let i=0; i<sortedArray.length ;  i++){
           if(sortedArray[i]==findElement){
             position=i 
             console.log(position);

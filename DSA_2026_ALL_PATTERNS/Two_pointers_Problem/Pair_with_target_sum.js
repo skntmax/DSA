@@ -115,5 +115,4 @@ let right =  numbers.length - 1
         left++
     }
  }
-    
 };

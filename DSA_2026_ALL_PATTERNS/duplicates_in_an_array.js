@@ -339,8 +339,6 @@
 // positive → first occurrence
 // negative → already occurred
 
-
-
 var findDuplicates = function(nums) {
   let res = []
     for(let i =0 ; i<nums.length ; i++ ) {
