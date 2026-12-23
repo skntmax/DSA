@@ -1,21 +1,56 @@
-const {Worker}  = require('worker_threads');
-console.log('Main thread process:', process.pid)
 
-const worker = new Worker('./worker.js', {
-  workerData: { number: 40 }
-})
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-worker.on('message', (result) => {
-  console.log('Result from worker:', result)
-})
+import WorkerPool from './worker-pool.js';
 
-worker.on('error', (error) => {
-  console.error('Worker error:', error)
-})
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
-worker.on('exit', (code) => {
-  console.log('Worker exited with code', code)
-})
+const main = async () => {
 
-// setInterval(()=>  { console.log("main thread after 5 sec ");} , 1000 )
+    const totalCores = os.availableParallelism();
 
+    const pool = new WorkerPool(
+        path.join(__dirname, 'worker.js'),
+        totalCores
+    );
+
+    console.log('Main Process:', process.pid);
+    console.log('Available CPUs:', totalCores);
+
+    console.time('TOTAL POOL EXECUTION TIME');
+
+    const tasks = [];
+
+    for (let i = 0; i < 100; i++) {
+
+        tasks.push(
+            pool.execute({
+                number: Math.ceil(40 + Math.random() * 10)
+            })
+        );
+
+    }
+
+    const results = await Promise.all(tasks);
+
+    console.log('\n========== FINAL SUMMARY ==========');
+
+    console.table(
+        results.map(result => ({
+            Worker: result.worker,
+            ThreadID: result.threadId,
+            TaskID: result.taskId,
+            ExecutionTime: result.executionTime
+        }))
+    );
+
+    console.log('Total completed tasks:', results.length);
+
+    console.timeEnd('TOTAL POOL EXECUTION TIME');
+
+};
+
+main().catch(console.error);

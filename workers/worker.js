@@ -1,29 +1,48 @@
-const { parentPort, workerData } = require('worker_threads')
 
-// Total process start time
-const processStartTime = Date.now()
+import {
+    workerData,
+    parentPort,
+    threadId
+} from 'node:worker_threads';
 
-function fibonacci(n) {
-  if (n <= 1) return n
-  return fibonacci(n - 1) + fibonacci(n - 2)
-}
+import { performance } from 'node:perf_hooks';
 
-// Task start time (actual work)
-const taskStartTime = Date.now()
+const calculate = (number) => {
 
-const result = fibonacci(workerData?.number || 10)
+    let result = 0;
 
-// Task end time
-const taskEndTime = Date.now()
+    for (let i = 0; i < number * 100000; i++) {
+        result += i;
+    }
 
-// Total process end time
-const processEndTime = Date.now()
+    return result;
+};
 
-parentPort.postMessage({
-  input: workerData?.number || 10,
-  result,
-  taskTime: `${taskEndTime - taskStartTime} ms`,
-  totalProcessTime: `${processEndTime - processStartTime} ms`,
-  startedAt: new Date(processStartTime).toLocaleString(), // MS TO DATE 
-  finishedAt: new Date(processEndTime).toLocaleString() // MS TO DATE
-})
+parentPort.on('message', (task) => {
+
+    const startTime = performance.now();
+
+    try {
+
+        const result = calculate(task.number);
+
+        const endTime = performance.now();
+
+        parentPort.postMessage({
+            taskId: task.taskId,
+            worker: workerData.worker,
+            threadId,
+            input: task.number,
+            result,
+            executionTime: `${(endTime - startTime).toFixed(3)} ms`
+        });
+
+    } catch (error) {
+
+        parentPort.postMessage({
+            taskId: task.taskId,
+            error: error.message
+        });
+
+    }
+});
