@@ -3,14 +3,14 @@
 This file contains the table setup and corrected PostgreSQL queries
 using the original table and column names:
 
--   Table: `employees`
--   Employee name: `name`
--   Department: `department`
--   Salary: `salary`
+- Table: `employees`
+- Employee name: `name`
+- Department: `department`
+- Salary: `salary`
 
 ## 1. Create table
 
-``` sql
+```sql
 CREATE TABLE employees (
     id SERIAL PRIMARY KEY,
     name VARCHAR(100),
@@ -23,7 +23,7 @@ CREATE TABLE employees (
 
 ## 2. Insert sample records
 
-``` sql
+```sql
 INSERT INTO employees
     (name, department, salary, joining_date, details)
 VALUES
@@ -36,12 +36,72 @@ VALUES
     ('David', 'Finance', 75000, '2020-11-05',
      '{"skills":["Excel","Reporting"],"experience":5}'),
     ('Eve', 'Engineering', 95000, '2018-05-12',
-     '{"skills":["Golang","System Design"],"experience":6}');
+     '{"skills":["Golang","System Design"],"experience":6}')
+
+         ('Frank', 'Engineering', 110000, '2017-02-18',
+     '{"skills":["Java","Spring Boot","Kafka"],"experience":8}'),
+
+    ('Grace', 'HR', 65000, '2022-04-25',
+     '{"skills":["Recruitment","Communication"],"experience":3}'),
+
+    ('Henry', 'Finance', 80000, '2019-09-14',
+     '{"skills":["SQL","Excel","Accounting"],"experience":6}'),
+
+    ('Ivy', 'Marketing', 70000, '2021-02-08',
+     '{"skills":["SEO","Google Analytics"],"experience":4}'),
+
+    ('Jack', 'Engineering', 120000, '2016-06-30',
+     '{"skills":["Node.js","React","PostgreSQL"],"experience":9}'),
+
+    ('Kate', 'Sales', 55000, '2023-01-12',
+     '{"skills":["Negotiation","CRM"],"experience":2}'),
+
+    ('Leo', 'Engineering', 95000, '2020-08-19',
+     '{"skills":["Python","Django","Docker"],"experience":5}'),
+
+    ('Mia', 'HR', 72000, '2018-12-03',
+     '{"skills":["HR Management","Payroll"],"experience":7}'),
+
+    ('Noah', 'Finance', 90000, '2017-07-21',
+     '{"skills":["Financial Analysis","SQL"],"experience":8}'),
+
+    ('Olivia', 'Marketing', 85000, '2019-05-16',
+     '{"skills":["Content Marketing","SEO"],"experience":6}'),
+
+    ('Peter', 'Sales', 60000, '2022-11-09',
+     '{"skills":["Salesforce","Communication"],"experience":3}'),
+
+    ('Quinn', 'Engineering', 135000, '2015-03-11',
+     '{"skills":["Microservices","Kubernetes","AWS"],"experience":11}'),
+
+    ('Rose', 'Operations', 68000, '2021-09-27',
+     '{"skills":["Project Management","Excel"],"experience":4}'),
+
+    ('Sam', 'Engineering', 105000, '2018-10-15',
+     '{"skills":["JavaScript","TypeScript","NestJS"],"experience":7}'),
+
+    ('Tina', 'Finance', 78000, '2020-04-06',
+     '{"skills":["Accounting","Power BI"],"experience":5}'),
+
+    ('Uma', 'Operations', 75000, '2019-01-22',
+     '{"skills":["Logistics","Management"],"experience":6}'),
+
+    ('Victor', 'Engineering', 145000, '2014-08-17',
+     '{"skills":["System Design","Redis","Kafka"],"experience":12}'),
+
+    ('Wendy', 'Marketing', 62000, '2023-06-13',
+     '{"skills":["Social Media","Content Writing"],"experience":2}'),
+
+    ('Xavier', 'Sales', 95000, '2016-11-28',
+     '{"skills":["Business Development","CRM"],"experience":10}'),
+
+    ('Yara', 'Engineering', 115000, '2017-12-05',
+     '{"skills":["React","Next.js","Node.js"],"experience":8}');
 ```
 
 ## 3. Display all employees
 
-``` sql
+```sql
 SELECT *
 FROM employees;
 ```
@@ -51,7 +111,7 @@ FROM employees;
 `ROW_NUMBER()` assigns a unique row number within each department,
 starting with the highest salary.
 
-``` sql
+```sql
 SELECT
     x.name,
     x.salary,
@@ -73,7 +133,7 @@ WHERE x.rn = 1;
 This version uses `MAX()` as a window function and returns every
 employee whose salary equals the department maximum.
 
-``` sql
+```sql
 SELECT
     x.name,
     x.salary,
@@ -98,7 +158,7 @@ results.
 
 Use `MIN()`, not `MAX()`, to calculate the minimum salary.
 
-``` sql
+```sql
 SELECT
     x.name,
     x.salary,
@@ -120,7 +180,7 @@ WHERE x.salary = x.min_salary;
 the next rank. This returns all employees earning the second-highest
 distinct salary in each department.
 
-``` sql
+```sql
 SELECT
     x.name,
     x.salary,
@@ -142,7 +202,7 @@ with `RANK()`. `RANK()` can skip rank numbers after ties.
 
 ## 8. Second-lowest salary in each department
 
-``` sql
+```sql
 SELECT
     x.name,
     x.salary,
@@ -161,7 +221,7 @@ WHERE x.salary_rank = 2;
 
 ## 9. Department-wise total salary
 
-``` sql
+```sql
 SELECT
     e.department,
     SUM(e.salary) AS total_salary
@@ -174,7 +234,7 @@ GROUP BY e.department;
 `WHERE` filters individual rows before grouping. `HAVING` filters groups
 after aggregation.
 
-``` sql
+```sql
 SELECT
     e.department,
     SUM(e.salary) AS total_salary
@@ -186,25 +246,29 @@ HAVING SUM(e.salary) > 10000;
 
 ## 11. Useful window-function revision
 
-  -----------------------------------------------------------------------
-  Function                            Purpose
-  ----------------------------------- -----------------------------------
-  `ROW_NUMBER()`                      Assigns a unique sequential number
-                                      to each row in a partition.
+---
 
-  `RANK()`                            Gives tied rows the same rank and
-                                      skips subsequent rank numbers.
+Function Purpose
 
-  `DENSE_RANK()`                      Gives tied rows the same rank
-                                      without skipping subsequent rank
-                                      numbers.
+---
 
-  `MAX() OVER()`                      Calculates the maximum value while
-                                      retaining individual rows.
+`ROW_NUMBER()` Assigns a unique sequential number
+to each row in a partition.
 
-  `MIN() OVER()`                      Calculates the minimum value while
-                                      retaining individual rows.
-  -----------------------------------------------------------------------
+`RANK()` Gives tied rows the same rank and
+skips subsequent rank numbers.
+
+`DENSE_RANK()` Gives tied rows the same rank
+without skipping subsequent rank
+numbers.
+
+`MAX() OVER()` Calculates the maximum value while
+retaining individual rows.
+
+`MIN() OVER()` Calculates the minimum value while
+retaining individual rows.
+
+---
 
 ### Important distinction
 
@@ -229,6 +293,7 @@ RANK()	Assigns the same rank to ties, skipping subsequent ranks.
 DENSE_RANK()	Assigns the same rank to ties without skipping ranks.
 NTILE(n)	Divides rows into approximately equal groups or buckets.
 <!-- MAX()	Finds maximum value. -->
+
 ```
 
 SELECT
@@ -249,8 +314,7 @@ SELECT
     ) AS bucket
 FROM employees;
 
-``` 
-
+```
 
 <!-- 2. Aggregate Window Functions
 These are regular aggregate functions used with OVER().
@@ -280,7 +344,8 @@ SELECT
     ) AS max_salary
 
 FROM employees;
-``` 
+```
+
 <!-- 3. Value Window Functions
 Function	Purpose
 LAG()	Gets the value from a previous row.
@@ -307,8 +372,7 @@ SELECT
     ) AS highest_salary
 
 FROM employees;
-``` 
-
+```
 
 <!-- 4. Statistical Window Functions
 PostgreSQL also provides statistical functions that can be used with OVER().
@@ -332,4 +396,4 @@ SELECT
     ) AS cumulative_distribution
 
 FROM employees;
-``` 
+```
