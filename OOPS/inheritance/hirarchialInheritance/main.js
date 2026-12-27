@@ -36,3 +36,4 @@ console.log(newDebitUser.getAccountType());
 
 
 console.log(newCreditUser.getAccountType());
+

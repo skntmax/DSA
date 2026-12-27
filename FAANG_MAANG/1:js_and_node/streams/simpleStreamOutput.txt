@@ -1,0 +1,83 @@
+Dear Hiring Manager,
+I am writing to express my interest in the Senior Software Engineer / Full Stack Developer position. With over 5 years of experience building scalable web applications and enterprise systems, I bring hands-on expertise in full-stack development, backend engineering, microservices, and cloud-native architectures.
+Currently, I work as a Senior Software Engineer at Paytm, contributing to fintech platforms built with React.js, Java and Spring Boot microservices, NestJS, Kafka, Redis, PostgreSQL, and modern API architectures. My experience spans fintech, government, HRMS, job-tech, and enterprise workflow platforms, giving me the opportunity to work on systems with diverse scalability, security, and performance requirements.
+Throughout my career, I have taken ownership of features from design through development, deployment, and production support. Some of my key contributions include migrating more than 700,000 job records to a modern platform, building AI-powered modules for CV generation and career documents, developing high-volume partner and sales platforms, and designing event-driven microservice workflows using Kafka, Redis, and SQL databases.
+My core technical expertise includes:
+Backend: Java, Spring Boot, NestJS, and FastAPI
+Frontend: React.js, Next.js, React Native, Redux, and Material UI
+Microservices & Infrastructure: Kafka, Redis, Docker, Kubernetes, AWS, and Jenkins
+Databases: PostgreSQL, MySQL, and MongoDB
+Architecture: REST APIs, system design, HLD, LLD, and scalable distributed systems
+I am particularly interested in building reliable backend systems and scalable products where I can combine my full-stack experience with a strong focus on distributed systems, microservices, and backend architecture.
+I bring a strong ownership mindset, practical problem-solving skills, and experience working across the complete software development lifecycle. I am excited about the opportunity to contribute to a collaborative engineering team, solve complex technical challenges, and continue growing as an engineer.
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and technical skills can contribute to your team.
+Warm regards,
+Shashi Kant
+
+
+
+Dear Hiring Manager,
+I am writing to express my interest in the Senior Software Engineer / Full Stack Developer position. With over 5 years of experience building scalable web applications and enterprise systems, I bring hands-on expertise in full-stack development, backend engineering, microservices, and cloud-native architectures.
+Currently, I work as a Senior Software Engineer at Paytm, contributing to fintech platforms built with React.js, Java and Spring Boot microservices, NestJS, Kafka, Redis, PostgreSQL, and modern API architectures. My experience spans fintech, government, HRMS, job-tech, and enterprise workflow platforms, giving me the opportunity to work on systems with diverse scalability, security, and performance requirements.
+Throughout my career, I have taken ownership of features from design through development, deployment, and production support. Some of my key contributions include migrating more than 700,000 job records to a modern platform, building AI-powered modules for CV generation and career documents, developing high-volume partner and sales platforms, and designing event-driven microservice workflows using Kafka, Redis, and SQL databases.
+My core technical expertise includes:
+Backend: Java, Spring Boot, NestJS, and FastAPI
+Frontend: React.js, Next.js, React Native, Redux, and Material UI
+Microservices & Infrastructure: Kafka, Redis, Docker, Kubernetes, AWS, and Jenkins
+Databases: PostgreSQL, MySQL, and MongoDB
+Architecture: REST APIs, system design, HLD, LLD, and scalable distributed systems
+I am particularly interested in building reliable backend systems and scalable products where I can combine my full-stack experience with a strong focus on distributed systems, microservices, and backend architecture.
+I bring a strong ownership mindset, practical problem-solving skills, and experience working across the complete software development lifecycle. I am excited about the opportunity to contribute to a collaborative engineering team, solve complex technical challenges, and continue growing as an engineer.
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and technical skills can contribute to your team.
+Warm regards,
+Shashi Kant
+
+
+Dear Hiring Manager,
+I am writing to express my interest in the Senior Software Engineer / Full Stack Developer position. With over 5 years of experience building scalable web applications and enterprise systems, I bring hands-on expertise in full-stack development, backend engineering, microservices, and cloud-native architectures.
+Currently, I work as a Senior Software Engineer at Paytm, contributing to fintech platforms built with React.js, Java and Spring Boot microservices, NestJS, Kafka, Redis, PostgreSQL, and modern API architectures. My experience spans fintech, government, HRMS, job-tech, and enterprise workflow platforms, giving me the opportunity to work on systems with diverse scalability, security, and performance requirements.
+Throughout my career, I have taken ownership of features from design through development, deployment, and production support. Some of my key contributions include migrating more than 700,000 job records to a modern platform, building AI-powered modules for CV generation and career documents, developing high-volume partner and sales platforms, and designing event-driven microservice workflows using Kafka, Redis, and SQL databases.
+My core technical expertise includes:
+Backend: Java, Spring Boot, NestJS, and FastAPI
+Frontend: React.js, Next.js, React Native, Redux, and Material UI
+Microservices & Infrastructure: Kafka, Redis, Docker, Kubernetes, AWS, and Jenkins
+Databases: PostgreSQL, MySQL, and MongoDB
+Architecture: REST APIs, system design, HLD, LLD, and scalable distributed systems
+I am particularly interested in building reliable backend systems and scalable products where I can combine my full-stack experience with a strong focus on distributed systems, microservices, and backend architecture.
+I bring a strong ownership mindset, practical problem-solving skills, and experience working across the complete software development lifecycle. I am excited about the opportunity to contribute to a collaborative engineering team, solve complex technical challenges, and continue growing as an engineer.
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and technical skills can contribute to your team.
+Warm regards,
+Shashi Kant
+
+Dear Hiring Manager,
+I am writing to express my interest in the Senior Software Engineer / Full Stack Developer position. With over 5 years of experience building scalable web applications and enterprise systems, I bring hands-on expertise in full-stack development, backend engineering, microservices, and cloud-native architectures.
+Currently, I work as a Senior Software Engineer at Paytm, contributing to fintech platforms built with React.js, Java and Spring Boot microservices, NestJS, Kafka, Redis, PostgreSQL, and modern API architectures. My experience spans fintech, government, HRMS, job-tech, and enterprise workflow platforms, giving me the opportunity to work on systems with diverse scalability, security, and performance requirements.
+Throughout my career, I have taken ownership of features from design through development, deployment, and production support. Some of my key contributions include migrating more than 700,000 job records to a modern platform, building AI-powered modules for CV generation and career documents, developing high-volume partner and sales platforms, and designing event-driven microservice workflows using Kafka, Redis, and SQL databases.
+My core technical expertise includes:
+Backend: Java, Spring Boot, NestJS, and FastAPI
+Frontend: React.js, Next.js, React Native, Redux, and Material UI
+Microservices & Infrastructure: Kafka, Redis, Docker, Kubernetes, AWS, and Jenkins
+Databases: PostgreSQL, MySQL, and MongoDB
+Architecture: REST APIs, system design, HLD, LLD, and scalable distributed systems
+I am particularly interested in building reliable backend systems and scalable products where I can combine my full-stack experience with a strong focus on distributed systems, microservices, and backend architecture.
+I bring a strong ownership mindset, practical problem-solving skills, and experience working across the complete software development lifecycle. I am excited about the opportunity to contribute to a collaborative engineering team, solve complex technical challenges, and continue growing as an engineer.
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and technical skills can contribute to your team.
+Warm regards,
+Shashi Kant
+
+Dear Hiring Manager,
+I am writing to express my interest in the Senior Software Engineer / Full Stack Developer position. With over 5 years of experience building scalable web applications and enterprise systems, I bring hands-on expertise in full-stack development, backend engineering, microservices, and cloud-native architectures.
+Currently, I work as a Senior Software Engineer at Paytm, contributing to fintech platforms built with React.js, Java and Spring Boot microservices, NestJS, Kafka, Redis, PostgreSQL, and modern API architectures. My experience spans fintech, government, HRMS, job-tech, and enterprise workflow platforms, giving me the opportunity to work on systems with diverse scalability, security, and performance requirements.
+Throughout my career, I have taken ownership of features from design through development, deployment, and production support. Some of my key contributions include migrating more than 700,000 job records to a modern platform, building AI-powered modules for CV generation and career documents, developing high-volume partner and sales platforms, and designing event-driven microservice workflows using Kafka, Redis, and SQL databases.
+My core technical expertise includes:
+Backend: Java, Spring Boot, NestJS, and FastAPI
+Frontend: React.js, Next.js, React Native, Redux, and Material UI
+Microservices & Infrastructure: Kafka, Redis, Docker, Kubernetes, AWS, and Jenkins
+Databases: PostgreSQL, MySQL, and MongoDB
+Architecture: REST APIs, system design, HLD, LLD, and scalable distributed systems
+I am particularly interested in building reliable backend systems and scalable products where I can combine my full-stack experience with a strong focus on distributed systems, microservices, and backend architecture.
+I bring a strong ownership mindset, practical problem-solving skills, and experience working across the complete software development lifecycle. I am excited about the opportunity to contribute to a collaborative engineering team, solve complex technical challenges, and continue growing as an engineer.
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and technical skills can contribute to your team.
+Warm regards,
+Shashi Kant
+

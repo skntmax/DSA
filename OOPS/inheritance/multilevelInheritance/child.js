@@ -6,8 +6,7 @@ import {Parents} from "./parent.js";
           super()
           this.userType = "Child" 
     }
-    
-
+  
     walk() {
       console.log("child walks");
     }
