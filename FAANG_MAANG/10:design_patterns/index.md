@@ -112,13 +112,13 @@ most important :
 4. Retry Pattern
 5. Timeout Pattern
 6. Bulkhead Pattern
-7. Saga Pattern
-8. CQRS
-9. Event Sourcing
-10. Transactional Outbox
-11. Database per Service
+7. Saga Pattern : DONE
+8. CQRS : DONE
+9. Event Sourcing : DONE
+10. Transactional Outbox : DONe
+11. Database per Service :
 12. Strangler Fig
-13. Sidecar Pattern
+13. Sidecar Pattern :
 14. Ambassador Pattern
 15. Branch by Abstraction
 
@@ -139,14 +139,13 @@ most important :
 
 8: Caching Design Patterns
 
-1. Cache-Aside
-2. Read-Through
-3. Write-Through
-4. Write-Behind
-5. Refresh-Ahead
-6. Write-Around
-7. Cache Invalidation
-8. Distributed Cache
+1. Cache-Aside : store in db , then store in cache and starts reading cache at first level
+   Cache-Aside : App checks cache App updates DB/cache
+   Read-Through : Cache loads missing data Depends on write policy
+   Write-Through : Read from cache Cache + DB synchronously
+   Write-Behind : Read from cache Cache first, DB asynchronously
+   Read-Around : DB on cache miss Usually DB directly
+   Refresh-Ahead : Cache proactively refreshed Background refresh
 
 9 : Concurrency and Distributed System Patterns
 
