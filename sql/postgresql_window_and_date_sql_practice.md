@@ -319,5 +319,5 @@ without collapsing rows.
 4.  `CURRENT_DATE` returns a `date` ; subtracting one date from another
     returns a number of days.
 5.  `AGE()` returns an interval, not a numeric year count.
-6.  Window functions retain individual rows, whereas `GROUP BY` combines
+6.  Window functions retain individual rows, whereas    `GROUP BY` combines
     rows into groups.
